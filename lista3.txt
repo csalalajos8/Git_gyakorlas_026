@@ -8,3 +8,4 @@ camember sajt
 kislabda, frjtoj s, pisztr ng 
 kacsa, liba, csirke 
 >>>>>>> master
+szarvas, facan 
