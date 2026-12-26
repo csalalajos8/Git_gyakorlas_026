@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 alma
+=======
+alma, k rte, szilva, tej, vaj, l mpa, 
+camember sajt
+kislabda, frjtoj s, pisztr ng 
+kacsa, liba, csirke 
+vajbab 
+>>>>>>> feature2
